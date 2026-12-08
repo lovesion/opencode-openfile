@@ -1,0 +1,40 @@
+{
+  "name": "opencode-openfile",
+  "version": "0.1.0",
+  "description": "Make absolute paths mentioned in an OpenCode session clickable, opening them with the system default handler (VSCodium on Wayland for text files, file manager for directories).",
+  "license": "MIT",
+  "author": "lovesion",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "path",
+    "hyperlink",
+    "wayland",
+    "vscodium"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lovesion/opencode-openfile.git"
+  },
+  "homepage": "https://github.com/lovesion/opencode-openfile#readme",
+  "bugs": {
+    "url": "https://github.com/lovesion/opencode-openfile/issues"
+  },
+  "engines": {
+    "opencode": ">=2.4.0"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.4.0"
+  }
+}
